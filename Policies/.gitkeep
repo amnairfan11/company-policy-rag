@@ -1,0 +1,7 @@
+Place your policy PDF documents in this folder, then run:
+
+    python -m scripts.ingest --reset
+
+Any .pdf file dropped here will be picked up automatically.
+This file is just a placeholder to keep the folder tracked by git.
+Your actual PDF files are gitignored and will never be committed.

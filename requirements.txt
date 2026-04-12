@@ -1,0 +1,12 @@
+# ── PDF Processing ────────────────────────────────────────────────────────────
+PyMuPDF>=1.24.0
+
+# ── Vector Store ──────────────────────────────────────────────────────────────
+chromadb>=0.5.0
+
+# ── Ollama Client (HTTP — used for both embeddings and LLM) ──────────────────
+requests>=2.31.0
+
+# ── Environment Variables ─────────────────────────────────────────────────────
+python-dotenv>=1.0.0
+

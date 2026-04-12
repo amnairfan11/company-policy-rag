@@ -1,0 +1,36 @@
+# ── Environment & Secrets ─────────────────────────────────────────────────────
+.env
+
+# ── Company-specific content (stays off the repo) ────────────────────────────
+# Ignore everything inside Policies/ except the placeholder
+Policies/*
+!Policies/.gitkeep
+# Preprocessed Markdown files generated from PDFs
+processed/
+# Your customised system prompt (copy from system_prompt.example.txt)
+system_prompt.txt
+
+# ── Generated data ────────────────────────────────────────────────────────────
+data/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# ── Virtual environment ───────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
